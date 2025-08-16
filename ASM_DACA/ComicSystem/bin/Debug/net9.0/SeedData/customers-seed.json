@@ -1,0 +1,37 @@
+[
+  {
+    "_id": {"$oid": "60d21b4667d0d8992e610b01"},
+    "CustomerId": 1,
+    "FullName": "John Smith",
+    "PhoneNumber": "1234567890",
+    "RegistrationDate": {"$date": "2023-10-01T10:30:00Z"}
+  },
+  {
+    "_id": {"$oid": "60d21b4667d0d8992e610b02"},
+    "CustomerId": 2,
+    "FullName": "Emma Johnson",
+    "PhoneNumber": "2345678901",
+    "RegistrationDate": {"$date": "2023-10-05T15:45:00Z"}
+  },
+  {
+    "_id": {"$oid": "60d21b4667d0d8992e610b03"},
+    "CustomerId": 3,
+    "FullName": "Michael Brown",
+    "PhoneNumber": "3456789012",
+    "RegistrationDate": {"$date": "2023-10-10T09:15:00Z"}
+  },
+  {
+    "_id": {"$oid": "60d21b4667d0d8992e610b04"},
+    "CustomerId": 4,
+    "FullName": "Olivia Davis",
+    "PhoneNumber": "4567890123",
+    "RegistrationDate": {"$date": "2023-10-15T14:20:00Z"}
+  },
+  {
+    "_id": {"$oid": "60d21b4667d0d8992e610b05"},
+    "CustomerId": 5,
+    "FullName": "William Wilson",
+    "PhoneNumber": "5678901234",
+    "RegistrationDate": {"$date": "2023-10-20T11:10:00Z"}
+  }
+]

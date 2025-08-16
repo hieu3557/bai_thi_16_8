@@ -1,0 +1,114 @@
+<!-- Views/Rentals/AddItems.cshtml -->
+@model ComicSystem.ViewModels.AddToRentalViewModel
+
+@{
+    ViewData["Title"] = "Add Items to Rental";
+}
+
+<h1>Add Items to Rental</h1>
+
+<div class="card mb-4">
+    <div class="card-header">
+        <h5 class="card-title">Rental Information</h5>
+    </div>
+    <div class="card-body">
+        <dl class="row">
+            <dt class="col-sm-3">Customer Name</dt>
+            <dd class="col-sm-9">@ViewBag.CustomerName</dd>
+
+            <dt class="col-sm-3">Rental Date</dt>
+            <dd class="col-sm-9">@ViewBag.RentalDate</dd>
+
+            <dt class="col-sm-3">Return Date</dt>
+            <dd class="col-sm-9">@ViewBag.ReturnDate</dd>
+        </dl>
+    </div>
+</div>
+
+<div class="row">
+    <div class="col-md-6">
+        <div class="card">
+            <div class="card-header">
+                <h5 class="card-title">Add Comic Book to Rental</h5>
+            </div>
+            <div class="card-body">
+                <form asp-action="AddItems">
+                    <input type="hidden" name="id" value="@ViewBag.RentalId" />
+                    <div asp-validation-summary="ModelOnly" class="text-danger"></div>
+
+                    <div class="mb-3">
+                        <label asp-for="ComicBookId" class="form-label"></label>
+                        <select asp-for="ComicBookId" class="form-select" asp-items="ViewBag.ComicBooks">
+                            <option value="">-- Select Comic Book --</option>
+                        </select>
+                        <span asp-validation-for="ComicBookId" class="text-danger"></span>
+                    </div>
+
+                    <div class="mb-3">
+                        <label asp-for="Quantity" class="form-label"></label>
+                        <input asp-for="Quantity" class="form-control" min="1" max="10" />
+                        <span asp-validation-for="Quantity" class="text-danger"></span>
+                    </div>
+
+                    <div class="mb-3">
+                        <button type="submit" class="btn btn-primary">
+                            <i class="bi bi-plus-circle me-1"></i> Add to Rental
+                        </button>
+                        <a asp-action="Details" asp-route-id="@ViewBag.RentalId" class="btn btn-secondary">
+                            <i class="bi bi-arrow-left me-1"></i> Back to Rental
+                        </a>
+                    </div>
+                </form>
+            </div>
+        </div>
+    </div>
+
+    <div class="col-md-6">
+        <div class="card">
+            <div class="card-header">
+                <h5 class="card-title">Available Comic Books</h5>
+            </div>
+            <div class="card-body">
+                @if (Model.AvailableBooks == null || !Model.AvailableBooks.Any())
+                {
+                    <div class="alert alert-info">
+                        <i class="bi bi-info-circle me-2"></i> No available comic books found.
+                    </div>
+                }
+                else
+                {
+                    <div class="list-group">
+                        @foreach (var book in Model.AvailableBooks)
+                        {
+                            <a href="#" class="list-group-item list-group-item-action" onclick="selectBook('@book.Id')">
+                                <div class="d-flex w-100 justify-content-between">
+                                    <h5 class="mb-1">@book.Title</h5>
+                                    <span class="badge bg-primary rounded-pill">@book.PricePerDay.ToString("C")</span>
+                                </div>
+                                <p class="mb-1">Author: @book.Author</p>
+                            </a>
+                        }
+                    </div>
+                }
+            </div>
+        </div>
+    </div>
+</div>
+
+@section Scripts {
+    @{
+        await Html.RenderPartialAsync("_ValidationScriptsPartial");
+    }
+    <script>
+        function selectBook(id) {
+            document.getElementById('ComicBookId').value = id;
+            // Highlight the selected book
+            document.querySelectorAll('.list-group-item').forEach(item => {
+                item.classList.remove('active');
+                if (item.onclick.toString().includes(id)) {
+                    item.classList.add('active');
+                }
+            });
+        }
+    </script>
+}

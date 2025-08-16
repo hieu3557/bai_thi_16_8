@@ -1,0 +1,22 @@
+[
+  {
+    "_id": {"$oid": "60d21b4667d0d8992e610a01"},
+    "CounterName": "CustomerId",
+    "SequenceValue": 5
+  },
+  {
+    "_id": {"$oid": "60d21b4667d0d8992e610a02"},
+    "CounterName": "ComicBookId",
+    "SequenceValue": 10
+  },
+  {
+    "_id": {"$oid": "60d21b4667d0d8992e610a03"},
+    "CounterName": "RentalId",
+    "SequenceValue": 4
+  },
+  {
+    "_id": {"$oid": "60d21b4667d0d8992e610a04"},
+    "CounterName": "RentalDetailId",
+    "SequenceValue": 8
+  }
+]

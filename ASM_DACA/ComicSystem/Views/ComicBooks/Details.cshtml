@@ -1,0 +1,48 @@
+<!-- Views/ComicBooks/Details.cshtml -->
+@model ComicSystem.ViewModels.ComicBookViewModel
+
+@{
+    ViewData["Title"] = "Comic Book Details";
+}
+
+<h1>Comic Book Details</h1>
+
+<div class="card mb-4">
+    <div class="card-body">
+        <dl class="row">
+            <dt class="col-sm-3">@Html.DisplayNameFor(model => model.ComicBookId)</dt>
+            <dd class="col-sm-9">@Html.DisplayFor(model => model.ComicBookId)</dd>
+
+            <dt class="col-sm-3">@Html.DisplayNameFor(model => model.Title)</dt>
+            <dd class="col-sm-9">@Html.DisplayFor(model => model.Title)</dd>
+
+            <dt class="col-sm-3">@Html.DisplayNameFor(model => model.Author)</dt>
+            <dd class="col-sm-9">@Html.DisplayFor(model => model.Author)</dd>
+
+            <dt class="col-sm-3">@Html.DisplayNameFor(model => model.PricePerDay)</dt>
+            <dd class="col-sm-9">@Html.DisplayFor(model => model.PricePerDay)</dd>
+
+            <dt class="col-sm-3">@Html.DisplayNameFor(model => model.IsAvailable)</dt>
+            <dd class="col-sm-9">
+                @if (Model.IsAvailable)
+                {
+                    <span class="badge bg-success">Available</span>
+                }
+                else
+                {
+                    <span class="badge bg-danger">Rented</span>
+                }
+            </dd>
+        </dl>
+    </div>
+    <div class="card-footer">
+        <div class="btn-group">
+            <a asp-action="Edit" asp-route-id="@Model.Id" class="btn btn-primary">
+                <i class="bi bi-pencil me-1"></i> Edit
+            </a>
+            <a asp-action="Index" class="btn btn-secondary">
+                <i class="bi bi-arrow-left me-1"></i> Back to List
+            </a>
+        </div>
+    </div>
+</div>

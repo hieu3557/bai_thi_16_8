@@ -1,0 +1,76 @@
+﻿<!-- Views/Home/Index.cshtml -->
+@{
+    ViewData["Title"] = "Home Page";
+}
+
+<div class="text-center">
+    <h1 class="display-4">Welcome to Comic System</h1>
+    <p>Your online comic book rental management system</p>
+</div>
+
+<div class="row mt-4">
+    <div class="col-md-6">
+        <div class="card">
+            <div class="card-header bg-primary text-white">
+                <h5 class="card-title mb-0">Statistics</h5>
+            </div>
+            <div class="card-body">
+                <div class="row">
+                    <div class="col-md-6">
+                        <div class="d-flex align-items-center mb-3">
+                            <div class="me-3">
+                                <i class="bi bi-book fs-1 text-primary"></i>
+                            </div>
+                            <div>
+                                <h6 class="mb-0">Comic Books</h6>
+                                <h3 class="mb-0">@ViewBag.ComicBookCount</h3>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-md-6">
+                        <div class="d-flex align-items-center mb-3">
+                            <div class="me-3">
+                                <i class="bi bi-cart fs-1 text-primary"></i>
+                            </div>
+                            <div>
+                                <h6 class="mb-0">Rentals</h6>
+                                <h3 class="mb-0">@ViewBag.RentalCount</h3>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <div class="col-md-6">
+        <div class="card">
+            <div class="card-header bg-primary text-white">
+                <h5 class="card-title mb-0">Quick Actions</h5>
+            </div>
+            <div class="card-body">
+                <div class="row">
+                    <div class="col-md-6 mb-3">
+                        <a asp-controller="ComicBooks" asp-action="Create" class="btn btn-outline-primary d-block">
+                            <i class="bi bi-plus-circle me-2"></i>Add Comic Book
+                        </a>
+                    </div>
+                    <div class="col-md-6 mb-3">
+                        <a asp-controller="Customers" asp-action="Create" class="btn btn-outline-primary d-block">
+                            <i class="bi bi-person-plus me-2"></i>Register Customer
+                        </a>
+                    </div>
+                    <div class="col-md-6 mb-3">
+                        <a asp-controller="Rentals" asp-action="Create" class="btn btn-outline-primary d-block">
+                            <i class="bi bi-cart-plus me-2"></i>New Rental
+                        </a>
+                    </div>
+                    <div class="col-md-6 mb-3">
+                        <a asp-controller="Report" asp-action="Index" class="btn btn-outline-primary d-block">
+                            <i class="bi bi-file-text me-2"></i>Generate Report
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>

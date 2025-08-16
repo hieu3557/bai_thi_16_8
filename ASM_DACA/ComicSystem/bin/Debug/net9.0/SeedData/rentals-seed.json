@@ -1,0 +1,106 @@
+[
+  {
+    "_id": {"$oid": "60d21b4667d0d8992e610d01"},
+    "RentalId": 1,
+    "CustomerId": "60d21b4667d0d8992e610b01",
+    "RentalDate": {"$date": "2024-01-10T09:00:00Z"},
+    "ReturnDate": {"$date": "2024-01-20T09:00:00Z"},
+    "Status": "Returned",
+    "RentalDetails": [
+      {
+        "_id": {"$oid": "60d21b4667d0d8992e610e01"},
+        "RentalDetailId": 1,
+        "RentalId": "60d21b4667d0d8992e610d01",
+        "ComicBookId": "60d21b4667d0d8992e610c01",
+        "Quantity": 1,
+        "PricePerDay": 2.50
+      },
+      {
+        "_id": {"$oid": "60d21b4667d0d8992e610e02"},
+        "RentalDetailId": 2,
+        "RentalId": "60d21b4667d0d8992e610d01",
+        "ComicBookId": "60d21b4667d0d8992e610c02",
+        "Quantity": 1,
+        "PricePerDay": 3.00
+      }
+    ]
+  },
+  {
+    "_id": {"$oid": "60d21b4667d0d8992e610d02"},
+    "RentalId": 2,
+    "CustomerId": "60d21b4667d0d8992e610b03",
+    "RentalDate": {"$date": "2024-01-15T14:30:00Z"},
+    "ReturnDate": {"$date": "2024-01-25T14:30:00Z"},
+    "Status": "Returned",
+    "RentalDetails": [
+      {
+        "_id": {"$oid": "60d21b4667d0d8992e610e03"},
+        "RentalDetailId": 3,
+        "RentalId": "60d21b4667d0d8992e610d02",
+        "ComicBookId": "60d21b4667d0d8992e610c03",
+        "Quantity": 1,
+        "PricePerDay": 2.75
+      }
+    ]
+  },
+  {
+    "_id": {"$oid": "60d21b4667d0d8992e610d03"},
+    "RentalId": 3,
+    "CustomerId": "60d21b4667d0d8992e610b02",
+    "RentalDate": {"$date": "2024-02-05T10:15:00Z"},
+    "ReturnDate": {"$date": "2024-02-12T10:15:00Z"},
+    "Status": "Returned",
+    "RentalDetails": [
+      {
+        "_id": {"$oid": "60d21b4667d0d8992e610e04"},
+        "RentalDetailId": 4,
+        "RentalId": "60d21b4667d0d8992e610d03",
+        "ComicBookId": "60d21b4667d0d8992e610c04",
+        "Quantity": 1,
+        "PricePerDay": 2.25
+      },
+      {
+        "_id": {"$oid": "60d21b4667d0d8992e610e05"},
+        "RentalDetailId": 5,
+        "RentalId": "60d21b4667d0d8992e610d03",
+        "ComicBookId": "60d21b4667d0d8992e610c05",
+        "Quantity": 1,
+        "PricePerDay": 1.75
+      },
+      {
+        "_id": {"$oid": "60d21b4667d0d8992e610e06"},
+        "RentalDetailId": 6,
+        "RentalId": "60d21b4667d0d8992e610d03",
+        "ComicBookId": "60d21b4667d0d8992e610c06",
+        "Quantity": 1,
+        "PricePerDay": 2.00
+      }
+    ]
+  },
+  {
+    "_id": {"$oid": "60d21b4667d0d8992e610d04"},
+    "RentalId": 4,
+    "CustomerId": "60d21b4667d0d8992e610b04",
+    "RentalDate": {"$date": "2024-03-10T16:45:00Z"},
+    "ReturnDate": {"$date": "2024-03-17T16:45:00Z"},
+    "Status": "Pending",
+    "RentalDetails": [
+      {
+        "_id": {"$oid": "60d21b4667d0d8992e610e07"},
+        "RentalDetailId": 7,
+        "RentalId": "60d21b4667d0d8992e610d04",
+        "ComicBookId": "60d21b4667d0d8992e610c07",
+        "Quantity": 1,
+        "PricePerDay": 1.50
+      },
+      {
+        "_id": {"$oid": "60d21b4667d0d8992e610e08"},
+        "RentalDetailId": 8,
+        "RentalId": "60d21b4667d0d8992e610d04",
+        "ComicBookId": "60d21b4667d0d8992e610c08",
+        "Quantity": 2,
+        "PricePerDay": 1.25
+      }
+    ]
+  }
+]

@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("BattleGame.Api")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+17045bc8c02538706886ed429cb689583fd836af")]
 [assembly: System.Reflection.AssemblyProductAttribute("BattleGame.Api")]
 [assembly: System.Reflection.AssemblyTitleAttribute("BattleGame.Api")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

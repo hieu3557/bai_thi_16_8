@@ -1,20 +1,20 @@
 {
   "format": 1,
   "restore": {
-    "E:\\P1\\dotnet_vscode file collections\\testground\\BattleGame\\BattleGame.Api\\BattleGame.Api.csproj": {}
+    "C:\\Users\\Admin\\bai_thi_16-8\\ASM_DMAS\\BattleGame\\BattleGame.Api\\BattleGame.Api.csproj": {}
   },
   "projects": {
-    "E:\\P1\\dotnet_vscode file collections\\testground\\BattleGame\\BattleGame.Api\\BattleGame.Api.csproj": {
+    "C:\\Users\\Admin\\bai_thi_16-8\\ASM_DMAS\\BattleGame\\BattleGame.Api\\BattleGame.Api.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "E:\\P1\\dotnet_vscode file collections\\testground\\BattleGame\\BattleGame.Api\\BattleGame.Api.csproj",
+        "projectUniqueName": "C:\\Users\\Admin\\bai_thi_16-8\\ASM_DMAS\\BattleGame\\BattleGame.Api\\BattleGame.Api.csproj",
         "projectName": "BattleGame.Api",
-        "projectPath": "E:\\P1\\dotnet_vscode file collections\\testground\\BattleGame\\BattleGame.Api\\BattleGame.Api.csproj",
-        "packagesPath": "C:\\Users\\ACER\\.nuget\\packages\\",
-        "outputPath": "E:\\P1\\dotnet_vscode file collections\\testground\\BattleGame\\BattleGame.Api\\obj\\",
+        "projectPath": "C:\\Users\\Admin\\bai_thi_16-8\\ASM_DMAS\\BattleGame\\BattleGame.Api\\BattleGame.Api.csproj",
+        "packagesPath": "C:\\Users\\Admin\\.nuget\\packages\\",
+        "outputPath": "C:\\Users\\Admin\\bai_thi_16-8\\ASM_DMAS\\BattleGame\\BattleGame.Api\\obj\\",
         "projectStyle": "PackageReference",
         "configFilePaths": [
-          "C:\\Users\\ACER\\AppData\\Roaming\\NuGet\\NuGet.Config"
+          "C:\\Users\\Admin\\AppData\\Roaming\\NuGet\\NuGet.Config"
         ],
         "originalTargetFrameworks": [
           "net9.0"
@@ -76,7 +76,7 @@
               "privateAssets": "all"
             }
           },
-          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\9.0.202/PortableRuntimeIdentifierGraph.json"
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\9.0.203/PortableRuntimeIdentifierGraph.json"
         }
       }
     }

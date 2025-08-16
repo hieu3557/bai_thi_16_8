@@ -1,0 +1,82 @@
+[
+  {
+    "_id": {"$oid": "60d21b4667d0d8992e610c01"},
+    "ComicBookId": 1,
+    "Title": "Batman: Year One",
+    "Author": "Frank Miller",
+    "PricePerDay": 2.50,
+    "IsAvailable": true
+  },
+  {
+    "_id": {"$oid": "60d21b4667d0d8992e610c02"},
+    "ComicBookId": 2,
+    "Title": "Watchmen",
+    "Author": "Alan Moore",
+    "PricePerDay": 3.00,
+    "IsAvailable": true
+  },
+  {
+    "_id": {"$oid": "60d21b4667d0d8992e610c03"},
+    "ComicBookId": 3,
+    "Title": "The Sandman",
+    "Author": "Neil Gaiman",
+    "PricePerDay": 2.75,
+    "IsAvailable": true
+  },
+  {
+    "_id": {"$oid": "60d21b4667d0d8992e610c04"},
+    "ComicBookId": 4,
+    "Title": "Saga",
+    "Author": "Brian K. Vaughan",
+    "PricePerDay": 2.25,
+    "IsAvailable": true
+  },
+  {
+    "_id": {"$oid": "60d21b4667d0d8992e610c05"},
+    "ComicBookId": 5,
+    "Title": "Maus",
+    "Author": "Art Spiegelman",
+    "PricePerDay": 1.75,
+    "IsAvailable": true
+  },
+  {
+    "_id": {"$oid": "60d21b4667d0d8992e610c06"},
+    "ComicBookId": 6,
+    "Title": "V for Vendetta",
+    "Author": "Alan Moore",
+    "PricePerDay": 2.00,
+    "IsAvailable": true
+  },
+  {
+    "_id": {"$oid": "60d21b4667d0d8992e610c07"},
+    "ComicBookId": 7,
+    "Title": "Persepolis",
+    "Author": "Marjane Satrapi",
+    "PricePerDay": 1.50,
+    "IsAvailable": true
+  },
+  {
+    "_id": {"$oid": "60d21b4667d0d8992e610c08"},
+    "ComicBookId": 8,
+    "Title": "One Piece Vol. 1",
+    "Author": "Eiichiro Oda",
+    "PricePerDay": 1.25,
+    "IsAvailable": true
+  },
+  {
+    "_id": {"$oid": "60d21b4667d0d8992e610c09"},
+    "ComicBookId": 9,
+    "Title": "Naruto Vol. 1",
+    "Author": "Masashi Kishimoto",
+    "PricePerDay": 1.25,
+    "IsAvailable": true
+  },
+  {
+    "_id": {"$oid": "60d21b4667d0d8992e610c10"},
+    "ComicBookId": 10,
+    "Title": "Attack on Titan Vol. 1",
+    "Author": "Hajime Isayama",
+    "PricePerDay": 1.50,
+    "IsAvailable": true
+  }
+]
